@@ -11,7 +11,6 @@ db_user = os.environ["POSTGRES_USER"]
 db_password = os.environ["POSTGRES_PASSWORD"]
 
 try:
-
     with psycopg.connect(
         host="localhost",
         port=5433,

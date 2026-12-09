@@ -15,3 +15,16 @@
 
 
 5.081 bewohnte Zellen, 252.754 Einwohner, Abweichung zur amtlichen Zahl rund 0,02 Prozent
+
+## Radien (Luftlinie)
+
+| Einrichtung | Radius | Grundlage |
+|---|---|---|
+| ÖPNV-Haltestelle | 400 m | Nahverkehrspläne München und Berlin (300–500 m für Bus/Tram) |
+| Supermarkt | 500 m | Nahversorgungsuntersuchung Braunschweig, 2004 |
+| Apotheke | 1.000 m | BBSR: bis 1.000 m in der Regel fußläufig |
+| Ladesäule | 500 m | Eigene Annahme, kein allgemeiner Richtwert gefunden |
+
+Grenzen:
+- Luftlinie statt Fußweg, das Ergebnis fällt daher etwas zu günstig aus.
+- ÖPNV einheitlich 400 m, ohne Unterscheidung nach Verkehrsmittel.
